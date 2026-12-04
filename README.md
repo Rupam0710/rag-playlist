@@ -167,7 +167,7 @@ flowchart TD
 |---|-------|-------|--------|--------|
 | 1 | RAG \| How does RAG Work \| RAG Explained | Fundamentals, why RAG, architecture | [`01_rag_fundamentals`](01_rag_fundamentals) | ⬜ |
 | 2 | Document Loaders in LangChain | Text, PDF, CSV, directory and web loaders — [notes & scripts](02_document_loaders/README.md) | [`02_document_loaders`](02_document_loaders) | ⬜ |
-| 3 | Text Splitters in LangChain | Chunking strategies | [`03_text_splitters`](03_text_splitters) | ⬜ |
+| 3 | Text Splitters in LangChain | Length, text-structure, Markdown/code and semantic chunking — [notes & scripts](03_text_splitters/README.md) | [`03_text_splitters`](03_text_splitters) | ⬜ |
 | 4 | Vector Stores in LangChain | Embeddings + vector DBs | [`04_vector_stores`](04_vector_stores) | ⬜ |
 | 5 | Retrievers in LangChain | Retrieval strategies | [`05_retrievers`](05_retrievers) | ⬜ |
 | 6 | YouTube Chatbot using LangChain | First end-to-end RAG system | [`06_youtube_chatbot`](06_youtube_chatbot) | ⬜ |
@@ -206,6 +206,9 @@ rag-playlist/
 │   ├── scripts/              # text / pdf / csv / directory / web loader scripts
 │   └── data/                 # Sample inputs (cricket.txt, CSV, PDFs, books/)
 ├── 03_text_splitters/
+│   ├── README.md             # Splitters covered, how to run, source repo link
+│   ├── scripts/              # length / structure / markdown / code / semantic splitter scripts
+│   └── data/                 # Sample input (dl-curriculum.pdf)
 ├── 04_vector_stores/
 ├── 05_retrievers/
 ├── 06_youtube_chatbot/
