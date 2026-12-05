@@ -169,7 +169,7 @@ flowchart TD
 | 2 | Document Loaders in LangChain | Text, PDF, CSV, directory and web loaders — [notes & scripts](02_document_loaders/README.md) | [`02_document_loaders`](02_document_loaders) | ⬜ |
 | 3 | Text Splitters in LangChain | Length, text-structure, Markdown/code and semantic chunking — [notes & scripts](03_text_splitters/README.md) | [`03_text_splitters`](03_text_splitters) | ⬜ |
 | 4 | Vector Stores in LangChain | Embeddings + vector DBs — Chroma add / search / filter / update / delete, [notes & notebook](04_vector_stores/README.md) | [`04_vector_stores`](04_vector_stores) | ⬜ |
-| 5 | Retrievers in LangChain | Retrieval strategies | [`05_retrievers`](05_retrievers) | ⬜ |
+| 5 | Retrievers in LangChain | Wikipedia, vector store, MMR, multi-query and contextual compression retrievers, [notes & notebook](05_retrievers/README.md) | [`05_retrievers`](05_retrievers) | ⬜ |
 | 6 | YouTube Chatbot using LangChain | First end-to-end RAG system | [`06_youtube_chatbot`](06_youtube_chatbot) | ⬜ |
 | 7 | RAG using LangGraph | Agentic RAG as a graph | [`07_rag_langgraph`](07_rag_langgraph) | ⬜ |
 | 8 | Advanced RAG: Corrective RAG (CRAG) | Retrieval grading + fallback | [`08_corrective_rag`](08_corrective_rag) | ⬜ |
@@ -213,6 +213,8 @@ rag-playlist/
 │   ├── README.md             # What the notebook covers, how to run, source link
 │   └── notebooks/            # Chroma notebook (chroma_vector_store.ipynb)
 ├── 05_retrievers/
+│   ├── README.md             # Retrievers covered, how to run, source link
+│   └── notebooks/            # Retrievers notebook (retrievers.ipynb)
 ├── 06_youtube_chatbot/
 ├── 07_rag_langgraph/
 ├── 08_corrective_rag/
